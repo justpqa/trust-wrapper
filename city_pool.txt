@@ -1,0 +1,305 @@
+Tokyo, Japan
+London, United Kingdom
+Sydney, Australia
+Mexico City, Mexico
+Hanoi, Vietnam
+Amsterdam, Netherlands
+Madrid, Spain
+Oslo, Norway
+Melbourne, Australia
+Washington, United States
+Chiang Mai, Thailand
+Casablanca, Morocco
+Antananarivo, Madagascar
+Abu Dhabi, United Arab Emirates
+Rotterdam, Netherlands
+Brussels, Belgium
+Antwerp, Belgium
+Valencia, Spain
+Seville, Spain
+Rome, Italy
+Milan, Italy
+Turin, Italy
+Bologna, Italy
+Salzburg, Austria
+Zurich, Switzerland
+Munich, Germany
+Hamburg, Germany
+Cologne, Germany
+Stuttgart, Germany
+Nice, France
+Bordeaux, France
+Dublin, Ireland
+Edinburgh, United Kingdom
+Manchester, United Kingdom
+Glasgow, United Kingdom
+Birmingham, United Kingdom
+Bristol, United Kingdom
+Stockholm, Sweden
+Gothenburg, Sweden
+Helsinki, Finland
+Reykjavik, Iceland
+Riga, Latvia
+Vilnius, Lithuania
+Krakow, Poland
+Prague, Czech Republic
+Bratislava, Slovakia
+Ljubljana, Slovenia
+Belgrade, Serbia
+Bucharest, Romania
+Athens, Greece
+Thessaloniki, Greece
+Ankara, Turkey
+Kyiv, Ukraine
+Saint Petersburg, Russia
+Valletta, Malta
+Luxembourg City, Luxembourg
+Los Angeles, United States
+Chicago, United States
+Boston, United States
+Miami, United States
+Austin, United States
+Denver, United States
+Philadelphia, United States
+Atlanta, United States
+Houston, United States
+Portland, United States
+San Diego, United States
+Nashville, United States
+New Orleans, United States
+Minneapolis, United States
+Las Vegas, United States
+Honolulu, United States
+Montreal, Canada
+Calgary, Canada
+Guadalajara, Mexico
+Monterrey, Mexico
+Havana, Cuba
+San Juan, Puerto Rico
+San Jose, Costa Rica
+Guatemala City, Guatemala
+Medellin, Colombia
+Cartagena, Colombia
+Quito, Ecuador
+Caracas, Venezuela
+Valparaiso, Chile
+Buenos Aires, Argentina
+Montevideo, Uruguay
+Asuncion, Paraguay
+Rio de Janeiro, Brazil
+Brasilia, Brazil
+Florianopolis, Brazil
+Recife, Brazil
+Curitiba, Brazil
+Busan, South Korea
+Osaka, Japan
+Kyoto, Japan
+Shanghai, China
+Shenzhen, China
+Chengdu, China
+Hangzhou, China
+Taipei, Taiwan
+Manila, Philippines
+Bangkok, Thailand
+Ho Chi Minh City, Vietnam
+Da Nang, Vietnam
+Kuala Lumpur, Malaysia
+Jakarta, Indonesia
+Denpasar, Indonesia
+Yangon, Myanmar
+Kathmandu, Nepal
+Colombo, Sri Lanka
+Delhi, India
+Kolkata, India
+Hyderabad, India
+Karachi, Pakistan
+Lahore, Pakistan
+Almaty, Kazakhstan
+Ulaanbaatar, Mongolia
+Dubai, United Arab Emirates
+Doha, Qatar
+Riyadh, Saudi Arabia
+Tel Aviv, Israel
+Amman, Jordan
+Beirut, Lebanon
+Tbilisi, Georgia
+Muscat, Oman
+Cape Town, South Africa
+Johannesburg, South Africa
+Durban, South Africa
+Lagos, Nigeria
+Abuja, Nigeria
+Dakar, Senegal
+Addis Ababa, Ethiopia
+Kampala, Uganda
+Dar es Salaam, Tanzania
+Zanzibar City, Tanzania
+Marrakesh, Morocco
+Tunis, Tunisia
+Algiers, Algeria
+Windhoek, Namibia
+Gaborone, Botswana
+Harare, Zimbabwe
+Maputo, Mozambique
+Port Louis, Mauritius
+Luanda, Angola
+Abidjan, Ivory Coast
+Brisbane, Australia
+Perth, Australia
+Adelaide, Australia
+Hobart, Australia
+Auckland, New Zealand
+Wellington, New Zealand
+Christchurch, New Zealand
+Suva, Fiji
+Darwin, Australia
+Kuwait City, Kuwait
+Sarajevo, Bosnia and Herzegovina
+Quebec City, Canada
+Leeds, United Kingdom
+Cardiff, Wales
+Belfast, Northern Ireland
+Galway, Ireland
+Oxford, United Kingdom
+Bath, United Kingdom
+York, United Kingdom
+The Hague, Netherlands
+Eindhoven, Netherlands
+Basel, Switzerland
+Lausanne, Switzerland
+Graz, Austria
+Dresden, Germany
+Dusseldorf, Germany
+Heidelberg, Germany
+Hanover, Germany
+Strasbourg, France
+Lille, France
+Annecy, France
+Granada, Spain
+San Sebastian, Spain
+Coimbra, Portugal
+Funchal, Portugal
+Genoa, Italy
+Palermo, Italy
+Aarhus, Denmark
+Odense, Denmark
+Trondheim, Norway
+Tromso, Norway
+Gdansk, Poland
+Wroclaw, Poland
+Cluj-Napoca, Romania
+Split, Croatia
+Tirana, Albania
+Skopje, North Macedonia
+Lviv, Ukraine
+Odesa, Ukraine
+Izmir, Turkey
+Antalya, Turkey
+Heraklion, Greece
+Halifax, Canada
+Winnipeg, Canada
+Phoenix, United States
+Salt Lake City, United States
+Pittsburgh, United States
+Baltimore, United States
+Charlotte, United States
+Kansas City, United States
+St. Louis, United States
+Anchorage, United States
+Charleston, United States
+Santa Fe, United States
+Boulder, United States
+Tucson, United States
+Albuquerque, United States
+Puebla, Mexico
+Tijuana, Mexico
+Antigua Guatemala, Guatemala
+San Salvador, El Salvador
+Managua, Nicaragua
+Santo Domingo, Dominican Republic
+Port-au-Prince, Haiti
+Bridgetown, Barbados
+Nassau, Bahamas
+Cali, Colombia
+Cuenca, Ecuador
+Arequipa, Peru
+Rosario, Argentina
+Bariloche, Argentina
+Belo Horizonte, Brazil
+Fortaleza, Brazil
+Georgetown, Guyana
+Paramaribo, Suriname
+Nagoya, Japan
+Kobe, Japan
+Naha, Japan
+Daegu, South Korea
+Jeju City, South Korea
+Macau, China
+Xiamen, China
+Wuhan, China
+Chongqing, China
+Suzhou, China
+Tianjin, China
+Hoi An, Vietnam
+Nha Trang, Vietnam
+Vientiane, Laos
+Luang Prabang, Laos
+Mandalay, Myanmar
+Malacca, Malaysia
+Surabaya, Indonesia
+Yogyakarta, Indonesia
+Davao City, Philippines
+Bandar Seri Begawan, Brunei
+Pune, India
+Ahmedabad, India
+Udaipur, India
+Varanasi, India
+Pokhara, Nepal
+Thimphu, Bhutan
+Islamabad, Pakistan
+Kabul, Afghanistan
+Bishkek, Kyrgyzstan
+Dushanbe, Tajikistan
+Manama, Bahrain
+Jeddah, Saudi Arabia
+Haifa, Israel
+Isfahan, Iran
+Damascus, Syria
+Fez, Morocco
+Oran, Algeria
+Tripoli, Libya
+Khartoum, Sudan
+Djibouti City, Djibouti
+Asmara, Eritrea
+Mombasa, Kenya
+Bujumbura, Burundi
+Lilongwe, Malawi
+Bulawayo, Zimbabwe
+Victoria Falls, Zimbabwe
+Pretoria, South Africa
+Port Elizabeth, South Africa
+Maseru, Lesotho
+Mbabane, Eswatini
+Lome, Togo
+Cotonou, Benin
+Niamey, Niger
+Freetown, Sierra Leone
+Banjul, Gambia
+Praia, Cape Verde
+Douala, Cameroon
+Yaounde, Cameroon
+Brazzaville, Republic of the Congo
+Goma, DR Congo
+Port Harcourt, Nigeria
+Saint-Denis, Reunion
+Gold Coast, Australia
+Newcastle, Australia
+Townsville, Australia
+Nelson, New Zealand
+Dunedin, New Zealand
+Apia, Samoa
+Nuku'alofa, Tonga
+Noumea, New Caledonia
+Papeete, French Polynesia
+Honiara, Solomon Islands
+Hagatna, Guam
