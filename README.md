@@ -1,4 +1,4 @@
-# trust-wrapper
+# TrustWrapper
 
 Experiments on "wrapper" algorithms that turn noisy pairwise LLM judgments into a consistent ranking.
 
