@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trust-wrapper"
+version = "0.1.0"
+description = "Wrapper algorithms that turn noisy pairwise LLM judgments into a consistent ranking"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "scipy",            # exact optimum in trust_wrapper.evaluation
+]
+
+[project.optional-dependencies]
+ollama = ["requests"]                   # trust_wrapper.oracles.ollama
+experiments = ["requests", "pandas", "matplotlib"]
+
+[project.urls]
+Repository = "https://github.com/justpqa/trust-wrapper"
+
+[tool.setuptools.packages.find]
+include = ["trust_wrapper*"]            # the library only; experiments/ stays in the repo
